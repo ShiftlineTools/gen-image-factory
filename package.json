@@ -122,17 +122,16 @@
     "vitest": "^3.2.4"
   },
   "overrides": {
-    "tar": ">=7.5.10",
-    "minimatch": ">=10.2.3",
+    "tar@^6.0.2": "7.5.24",
+    "minimatch@<11": "^11.0.8",
     "lodash": ">=4.18.1",
     "@xmldom/xmldom": ">=0.8.12",
-    "undici": ">=7.24.6",
+    "undici@^7.19.0": "^8.12.2",
+    "undici@^7.24.4": "^8.12.2",
+    "undici@^6.25.0": "^8.12.2",
     "picomatch": ">=2.3.2",
-    "brace-expansion": ">=5.0.6",
     "flatted": ">=3.4.2",
     "path-to-regexp": ">=0.1.13",
-    "serialize-javascript": ">=6.0.2",
-    "svgo": ">=3.3.3",
     "@tootallnate/once": ">=3.0.1",
     "file-type": ">=21.3.1",
     "exceljs": {
