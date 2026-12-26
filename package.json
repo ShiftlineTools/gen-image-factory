@@ -82,14 +82,14 @@
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
     "react-window": "^2.2.6",
-    "sharp": "^0.35.3",
+    "sharp": "^0.35.6",
     "sqlite3": "^5.1.7",
     "uuid": "^14.0.0",
     "yargs": "^17.0.0"
   },
   "devDependencies": {
     "@electron/rebuild": "^3.7.2",
-    "@ffflorian/electron-icon-generator": "^1.12.1",
+    "@ffflorian/electron-icon-generator": "^1.17.7",
     "@playwright/test": "^1.54.2",
     "@tailwindcss/postcss": "^4.1.11",
     "@testing-library/jest-dom": "^6.6.4",
