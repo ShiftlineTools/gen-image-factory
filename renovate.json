@@ -1,0 +1,39 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "timezone": "UTC",
+  "schedule": ["before 9am on monday"],
+  "labels": ["dependencies", "automated"],
+  "prConcurrentLimit": 10,
+  "platformAutomerge": true,
+  "packageRules": [
+    {
+      "description": "Automerge root devDependencies patch/minor after CI passes",
+      "matchFileNames": ["package.json"],
+      "matchDepTypes": ["devDependencies"],
+      "matchUpdateTypes": ["patch", "minor"],
+      "automerge": true
+    },
+    {
+      "description": "Manual-review packages: never automerge",
+      "matchPackageNames": ["electron", "sqlite3", "sharp"],
+      "automerge": false
+    },
+    {
+      "description": "All major updates require manual review",
+      "matchUpdateTypes": ["major"],
+      "automerge": false
+    },
+    {
+      "description": "Website is not built/tested by ci.yml; keep it out of automerge",
+      "matchFileNames": ["website/package.json"],
+      "automerge": false
+    }
+  ],
+  "vulnerabilityAlerts": {
+    "enabled": true,
+    "labels": ["security"],
+    "automerge": false,
+    "prConcurrentLimit": 5
+  }
+}
