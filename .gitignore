@@ -131,3 +131,6 @@ docs
 _bmad/
 .agents/
 .roo/
+
+# Claude Code local settings (user-specific, may hold approved commands)
+**/.claude/settings.local.json
