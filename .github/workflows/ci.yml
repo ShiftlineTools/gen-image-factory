@@ -412,22 +412,22 @@ jobs:
             fi
           done
 
-      - name: Run npm audit (high severity only, production dependencies)
+      - name: Run audit-ci (high severity only, production dependencies)
         run: |
-          # Only audit production dependencies to avoid blocking on dev-only tool vulnerabilities
-          # electron-icon-builder has vulnerabilities in its dependencies but is only used for icon generation
+          # audit-ci enforces the high-severity production gate configured in audit-ci.jsonc.
+          # Allowlisted advisories are time-boxed with an expiry date and must be reviewed.
           for i in $(seq 1 ${{ env.RETRY_MAX_ATTEMPTS }}); do
-            if npm audit --audit-level=high --omit=dev; then
-              echo "npm audit passed - no high-severity vulnerabilities found in production dependencies"
+            if npx audit-ci --config audit-ci.jsonc; then
+              echo "audit-ci passed - no high-severity vulnerabilities outside the allowlist in production dependencies"
               break
             else
               audit_exit=$?
               if [ $i -lt ${{ env.RETRY_MAX_ATTEMPTS }} ]; then
-                echo "npm audit failed, retrying in ${{ env.RETRY_DELAY_SECONDS }} seconds (attempt $i/${{ env.RETRY_MAX_ATTEMPTS }})..."
+                echo "audit-ci failed, retrying in ${{ env.RETRY_DELAY_SECONDS }} seconds (attempt $i/${{ env.RETRY_MAX_ATTEMPTS }})..."
                 sleep ${{ env.RETRY_DELAY_SECONDS }}
               else
-                echo "npm audit found high-severity vulnerabilities in production dependencies - this blocks the workflow!"
-                echo "Run 'npm audit --omit=dev' locally to see details, or 'npm audit fix' to attempt automatic fixes."
+                echo "audit-ci found high-severity vulnerabilities in production dependencies - this blocks the workflow!"
+                echo "Run 'npx audit-ci --config audit-ci.jsonc' locally to see details and review the allowlist/expiry in audit-ci.jsonc."
                 exit $audit_exit
               fi
             fi

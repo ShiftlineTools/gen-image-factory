@@ -1,0 +1,162 @@
+{
+  "$schema": "https://raw.githubusercontent.com/IBM/audit-ci/main/docs/schema.json",
+  "high": true,
+  "skip-dev": true,
+  "show-found": true,
+  "allowlist": [
+    {
+      "GHSA-25mm-r35j-6hgm": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-mhqm-9wj8-w7r4": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-jmj2-9c5q-vw73": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-hqgx-p3r3-2cfg": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-gvrf-jx37-rjv5": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-6wwr-g865-f46r": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-4pf9-5fpx-xmr6": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-3wwj-8j6r-q339": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-98v3-7xjr-fg83": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-wpwg-r92p-fjjh": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-rgjp-p5j7-w36x": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-qv2w-fc3h-pm27": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-p96f-8xj2-g85p": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-mpg7-vg3p-wc3m": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-ffhw-4r4q-5cwv": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-7c32-79xj-j3jp": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-72fp-85cc-g945": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-xm6h-2993-3ch9": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-9hmx-4f52-v64x": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-5qxq-cgm8-6j7r": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-343g-5v7x-x325": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    },
+    {
+      "GHSA-9239-v992-p74f": {
+        "active": true,
+        "notes": "Indirect tar@7.5.24 (sqlite3, node-gyp, cacache, app-builder-lib). tar@8 breaks sqlite3 sync extraction and node-gyp/app-builder-lib callers; revisit when those dependents support tar@8.",
+        "expiry": "2027-03-26"
+      }
+    }
+  ]
+}
