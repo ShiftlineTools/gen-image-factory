@@ -15,7 +15,7 @@ The documentation site is built with Docusaurus and consumes content from `../pu
 
 ### Prerequisites
 
-- Node.js >= 20.0
+- Node.js >= 22.19.0
 - npm
 
 ### Getting Started
@@ -138,7 +138,7 @@ The build output in `build/` is a static site that can be deployed to any static
 
 - Clear cache: `npm run clear`
 - Reinstall dependencies: `rm -rf node_modules && npm install`
-- Check Node.js version: Requires >= 20.0
+- Check Node.js version: Requires >= 22.19.0
 
 ## Project Structure
 
