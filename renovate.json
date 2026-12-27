@@ -8,15 +8,28 @@
   "platformAutomerge": true,
   "packageRules": [
     {
-      "description": "Automerge root devDependencies patch/minor after CI passes",
+      "description": "Group non-major root devDependency updates; automerge after CI passes",
       "matchFileNames": ["package.json"],
       "matchDepTypes": ["devDependencies"],
       "matchUpdateTypes": ["patch", "minor"],
+      "groupName": "root dev dependencies (non-major)",
+      "groupSlug": "root-dev-non-major",
       "automerge": true
     },
     {
-      "description": "Manual-review packages: never automerge",
+      "description": "Group non-major root runtime dependency updates; manual review",
+      "matchFileNames": ["package.json"],
+      "matchDepTypes": ["dependencies"],
+      "matchUpdateTypes": ["patch", "minor"],
+      "groupName": "root production dependencies (non-major)",
+      "groupSlug": "root-production-non-major",
+      "automerge": false
+    },
+    {
+      "description": "Manual-review packages: never automerge; keep out of auto-merge group",
       "matchPackageNames": ["electron", "sqlite3", "sharp"],
+      "groupName": "manual sensitive dependencies",
+      "groupSlug": "manual-sensitive-dependencies",
       "automerge": false
     },
     {
@@ -25,8 +38,11 @@
       "automerge": false
     },
     {
-      "description": "Website is not built/tested by ci.yml; keep it out of automerge",
+      "description": "Group website updates into one manual PR monthly; website is not built/tested by ci.yml",
       "matchFileNames": ["website/package.json"],
+      "groupName": "website dependencies",
+      "groupSlug": "website-dependencies",
+      "schedule": ["before 9am on the first day of the month"],
       "automerge": false
     }
   ],
