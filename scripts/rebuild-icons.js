@@ -4,7 +4,7 @@
  * Icon Rebuild Script
  * 
  * Rebuilds application icons from the source 1024x1024 PNG to platform-specific formats
- * using Sharp (secure, already in dependencies) and @ffflorian/electron-icon-generator.
+ * using Sharp (secure, already in dependencies) and png2icons.
  * 
  * Requirements:
  * - Source icon: build/icons/gen_image_factory_icon_tray_icon_1024x1024.png
@@ -15,7 +15,7 @@
  *   npm run rebuild-icons
  * 
  * Note: This script uses Sharp (already in dependencies) for PNG generation and
- * @ffflorian/electron-icon-generator (secure alternative) for ICO/ICNS conversion.
+ * png2icons for ICO/ICNS conversion.
  */
 
 const fs = require('fs');
@@ -56,7 +56,7 @@ const appxDir = path.join(__dirname, '../build/appx');
 async function generatePNGs() {
   console.log('Generating PNG files using Sharp...');
   const tasks = pngSizes.map(size => {
-    // Output as "16.png" etc. for icon-gen compatibility
+    // Output as "16.png" etc. for platform PNG assets
     const outputPath = path.join(pngDir, `${size}.png`);
     
     // Apply "Contained" look to ALL icons (Dock, Window, Tray)
