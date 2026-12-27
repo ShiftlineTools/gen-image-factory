@@ -17,10 +17,10 @@
     "theme-web": "node scripts/theme-web-assets.js"
   },
   "dependencies": {
-    "@docusaurus/core": "3.9.2",
-    "@docusaurus/plugin-google-gtag": "3.9.2",
-    "@docusaurus/preset-classic": "3.9.2",
-    "@easyops-cn/docusaurus-search-local": "^0.52.2",
+    "@docusaurus/core": "3.10.2",
+    "@docusaurus/plugin-google-gtag": "3.10.2",
+    "@docusaurus/preset-classic": "3.10.2",
+    "@easyops-cn/docusaurus-search-local": "^0.55.3",
     "@mdx-js/react": "^3.0.0",
     "clsx": "^2.0.0",
     "lucide-react": "^0.562.0",
@@ -30,9 +30,9 @@
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@docusaurus/module-type-aliases": "3.9.2",
-    "@docusaurus/tsconfig": "3.9.2",
-    "@docusaurus/types": "3.9.2",
+    "@docusaurus/module-type-aliases": "3.10.2",
+    "@docusaurus/tsconfig": "3.10.2",
+    "@docusaurus/types": "3.10.2",
     "typescript": "~5.6.2"
   },
   "browserslist": {
@@ -52,6 +52,8 @@
   },
   "overrides": {
     "lodash": ">=4.18.1",
+    "tinypool": ">=2.1.2",
+    "websocket-driver": ">=0.8.3",
     "minimatch@<11": "^11.0.8",
     "qs@~6.15.1": "^6.16.1",
     "undici@^7.19.0": "^8.12.2",
@@ -65,6 +67,6 @@
     "react-cookie-consent": {
       "js-cookie": ">=3.0.6 <4.0.0"
     },
-    "@docusaurus/theme-common": "3.9.2"
+    "@docusaurus/theme-common": "3.10.2"
   }
 }

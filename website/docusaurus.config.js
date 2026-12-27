@@ -41,6 +41,7 @@ const config = {
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
+    faster: false, // Docusaurus 3.10 enables Faster by default with v4; @docusaurus/faster is not installed
   },
 
   // Set the production url of your site here
