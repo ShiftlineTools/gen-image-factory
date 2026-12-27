@@ -102,7 +102,7 @@
     "audit-ci": "^8.1.1",
     "autoprefixer": "^10.4.21",
     "baseline-browser-mapping": "^2.9.14",
-    "electron": "^41.1.1",
+    "electron": "^42.0.0",
     "electron-builder": "^26.15.3",
     "eslint": "^9.32.0",
     "eslint-plugin-react": "^7.37.5",
